@@ -1,0 +1,81 @@
+body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(231, 213, 189);
+}
+
+header{
+    padding: 20px 10px;
+    color: white;
+    padding-top: 10px;
+    background-color: chocolate;
+}
+
+header h1{
+    margin: 0;
+}
+
+header p{
+    margin: 5px 0 0 0;
+}
+
+nav{
+    background-color: rgb(228, 135, 101);
+    padding: 10px 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+main{
+    margin: auto;
+    padding: 20px;
+    max-width: 1000px;
+}
+
+main h2{
+    padding: 20px 10px;
+    color: rgb(228, 99, 39);
+}
+
+#menu{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+#menu article{
+    border: 1px solid rgb(192, 178, 159);
+    border-radius: 10px;
+    background-color: rgb(245, 238, 235);
+    box-shadow: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+#menu article img{
+    margin: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(192, 178, 159);
+} 
+
+#menu article h3{
+    color: rgb(228, 99, 39);
+}
+
+#menu article p strong{
+    color: rgb(228, 99, 39);
+}
+
+footer p{
+    margin: 0;
+    padding: 20px;
+    color: white;
+    background-color: chocolate;
+}
